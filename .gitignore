@@ -1,0 +1,36 @@
+# ============================================================
+# File: .gitignore
+# ============================================================
+
+# Aliyun credentials (must NEVER be committed)
+.env
+
+# TPC-DS generated raw data (large files, not tracked)
+data/
+/tmp/tpcds_data/
+*.dat
+*.csv.gz
+
+# TPC-DS build artifacts
+data_gen/tools/
+data_gen/dsdgen
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

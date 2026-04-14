@@ -1,0 +1,32 @@
+# ============================================================
+# File: requirements.txt
+# Project: Cloud Data Warehouse (Alibaba Cloud OSS + MaxCompute)
+# Description: Python dependencies for data ingestion, processing, and analysis
+# ============================================================
+
+# Alibaba Cloud OSS SDK
+oss2==2.18.4
+
+# MaxCompute SDK (PyODPS)
+# Core library for interacting with MaxCompute
+pyodps==0.11.4
+
+# Data processing
+pandas==2.1.0
+numpy==1.26.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Logging
+loguru==0.7.2
+
+# Progress bar (for large file uploads)
+tqdm==4.66.1
+
+# HTTP requests (used for OSS retry mechanisms)
+requests==2.31.0
+
+# Jupyter environment (for exploratory analysis)
+jupyter==1.0.0
+ipython==8.17.2
